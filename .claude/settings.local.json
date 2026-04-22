@@ -1,0 +1,14 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python -c ' *)",
+      "Bash(jupyter nbconvert *)",
+      "Bash(jupyter kernelspec *)",
+      "Bash(venv/Scripts/python -c \"import numpy; import sklearn; print\\('numpy', numpy.__version__, 'sklearn', sklearn.__version__\\)\")",
+      "Bash(venv/Scripts/jupyter nbconvert *)",
+      "Bash(venv/Scripts/python -m nbconvert --to notebook --execute --inplace --ExecutePreprocessor.timeout=300 --ExecutePreprocessor.kernel_name=python3 02_supervised_modeling.ipynb)",
+      "Bash(venv/Scripts/pip install *)",
+      "Bash(venv/Scripts/python -m nbconvert --to notebook --execute --inplace --ExecutePreprocessor.timeout=300 --ExecutePreprocessor.kernel_name=python3 03_unsupervised_clustering.ipynb)"
+    ]
+  }
+}
